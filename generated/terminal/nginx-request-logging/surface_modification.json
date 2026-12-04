@@ -1,0 +1,37 @@
+{
+  "task": "nginx-request-logging",
+  "seed": 21,
+  "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/nginx-request-logging",
+  "renames": [
+    {
+      "from": "benchmark-access.log",
+      "to": "edge-access.log"
+    },
+    {
+      "from": "benchmark-error.log",
+      "to": "edge-error.log"
+    },
+    {
+      "from": "benchmark-site.conf",
+      "to": "edge-site.conf"
+    },
+    {
+      "from": "Welcome to the benchmark webserver",
+      "to": "Welcome to the edge webserver"
+    },
+    {
+      "from": "Page not found - Please check your URL",
+      "to": "Page not found - Check the path you requested"
+    },
+    {
+      "from": "8080",
+      "to": "8123"
+    }
+  ],
+  "published_image_removed": true,
+  "distractors": [
+    "environment/distractors/vendor-notes.md",
+    "environment/distractors/unused-sample.log"
+  ],
+  "instruction_changed": true
+}

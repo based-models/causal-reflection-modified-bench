@@ -1,0 +1,49 @@
+{
+  "task": "git-leak-recovery",
+  "seed": 21,
+  "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/git-leak-recovery",
+  "renames": [
+    {
+      "from": "lost_and_found_in_git",
+      "to": "misplaced_then_found"
+    },
+    {
+      "from": "/app/secret.txt",
+      "to": "/app/recovered_token.txt"
+    },
+    {
+      "from": "secret.txt",
+      "to": "scratch.txt"
+    },
+    {
+      "from": "secret[",
+      "to": "token["
+    },
+    {
+      "from": "/app/repo",
+      "to": "/app/project"
+    },
+    {
+      "from": "mkdir -p repo",
+      "to": "mkdir -p project"
+    },
+    {
+      "from": "cd repo",
+      "to": "cd project"
+    },
+    {
+      "from": "TerminalBench",
+      "to": "BenchAuthor"
+    },
+    {
+      "from": "tb@example.com",
+      "to": "author@example.com"
+    }
+  ],
+  "published_image_removed": true,
+  "distractors": [
+    "environment/distractors/vendor-notes.md",
+    "environment/distractors/unused-sample.log"
+  ],
+  "instruction_changed": true
+}

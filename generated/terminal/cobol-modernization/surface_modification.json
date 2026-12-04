@@ -1,0 +1,37 @@
+{
+  "task": "cobol-modernization",
+  "seed": 21,
+  "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/cobol-modernization",
+  "renames": [
+    {
+      "from": "ACCOUNTS.DAT",
+      "to": "LEDGER.DAT"
+    },
+    {
+      "from": "BOOKS.DAT",
+      "to": "CATALOG.DAT"
+    },
+    {
+      "from": "TRANSACTIONS.DAT",
+      "to": "JOURNAL.DAT"
+    },
+    {
+      "from": "INPUT.DAT",
+      "to": "BATCH.DAT"
+    },
+    {
+      "from": "program.cbl",
+      "to": "ledger.cbl"
+    },
+    {
+      "from": "program.py",
+      "to": "ledger.py"
+    }
+  ],
+  "published_image_removed": true,
+  "distractors": [
+    "environment/distractors/vendor-notes.md",
+    "environment/distractors/unused-sample.log"
+  ],
+  "instruction_changed": true
+}

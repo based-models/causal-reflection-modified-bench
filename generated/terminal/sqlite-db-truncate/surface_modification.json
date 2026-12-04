@@ -1,0 +1,25 @@
+{
+  "task": "sqlite-db-truncate",
+  "seed": 21,
+  "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/sqlite-db-truncate",
+  "renames": [
+    {
+      "from": "trunc.db",
+      "to": "clipped.db"
+    },
+    {
+      "from": "/app/recover.json",
+      "to": "/app/rows.json"
+    },
+    {
+      "from": "recover.json",
+      "to": "rows.json"
+    }
+  ],
+  "published_image_removed": true,
+  "distractors": [
+    "environment/distractors/vendor-notes.md",
+    "environment/distractors/unused-sample.log"
+  ],
+  "instruction_changed": true
+}

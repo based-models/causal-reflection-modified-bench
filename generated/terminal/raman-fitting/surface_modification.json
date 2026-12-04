@@ -1,0 +1,29 @@
+{
+  "task": "raman-fitting",
+  "seed": 21,
+  "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/raman-fitting",
+  "renames": [
+    {
+      "from": "graphene_format.dat",
+      "to": "spectrum_format.dat"
+    },
+    {
+      "from": "graphene.dat",
+      "to": "spectrum.dat"
+    },
+    {
+      "from": "/app/results.json",
+      "to": "/app/peak_fit.json"
+    },
+    {
+      "from": "results.json",
+      "to": "peak_fit.json"
+    }
+  ],
+  "published_image_removed": true,
+  "distractors": [
+    "environment/distractors/vendor-notes.md",
+    "environment/distractors/unused-sample.log"
+  ],
+  "instruction_changed": true
+}

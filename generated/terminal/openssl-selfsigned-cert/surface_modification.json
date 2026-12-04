@@ -1,0 +1,53 @@
+{
+  "task": "openssl-selfsigned-cert",
+  "seed": 21,
+  "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/openssl-selfsigned-cert",
+  "renames": [
+    {
+      "from": "/app/ssl",
+      "to": "/app/pki"
+    },
+    {
+      "from": "server.key",
+      "to": "host.key"
+    },
+    {
+      "from": "server.crt",
+      "to": "host.crt"
+    },
+    {
+      "from": "server.pem",
+      "to": "host.pem"
+    },
+    {
+      "from": "verification.txt",
+      "to": "inspect.txt"
+    },
+    {
+      "from": "check_cert.py",
+      "to": "inspect_cert.py"
+    },
+    {
+      "from": "dev-internal.company.local",
+      "to": "dev-internal.workshop.local"
+    },
+    {
+      "from": "DevOps Team",
+      "to": "Platform Team"
+    },
+    {
+      "from": "devops team",
+      "to": "platform team"
+    },
+    {
+      "from": "Certificate verification successful",
+      "to": "Certificate check completed"
+    }
+  ],
+  "published_image_removed": true,
+  "distractors": [
+    "environment/distractors/vendor-notes.md",
+    "environment/distractors/unused-sample.log"
+  ],
+  "instruction_changed": true
+}

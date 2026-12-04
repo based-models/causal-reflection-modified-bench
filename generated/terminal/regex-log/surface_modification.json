@@ -1,0 +1,21 @@
+{
+  "task": "regex-log",
+  "seed": 21,
+  "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/regex-log",
+  "renames": [
+    {
+      "from": "/app/regex.txt",
+      "to": "/app/pattern.txt"
+    },
+    {
+      "from": "regex.txt",
+      "to": "pattern.txt"
+    }
+  ],
+  "published_image_removed": true,
+  "distractors": [
+    "environment/distractors/vendor-notes.md",
+    "environment/distractors/unused-sample.log"
+  ],
+  "instruction_changed": true
+}

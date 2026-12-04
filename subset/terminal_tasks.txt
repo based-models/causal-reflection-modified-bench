@@ -1,0 +1,18 @@
+# Surface-form subset. Same ids as Terminal-Bench 2.1. Not the full 89.
+# Mix of easy/medium/hard and categories. Agent timeout is at most 1800s.
+fix-git
+cobol-modernization
+openssl-selfsigned-cert
+nginx-request-logging
+kv-store-grpc
+log-summary-date-ranges
+regex-log
+git-leak-recovery
+vulnerable-secret
+db-wal-recovery
+sqlite-db-truncate
+configure-git-webserver
+cancel-async-tasks
+crack-7z-hash
+raman-fitting
+build-cython-ext

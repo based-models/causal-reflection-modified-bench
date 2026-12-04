@@ -1,0 +1,33 @@
+{
+  "task": "vulnerable-secret",
+  "seed": 21,
+  "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/vulnerable-secret",
+  "renames": [
+    {
+      "from": "/app/results.txt",
+      "to": "/app/extracted_key.txt"
+    },
+    {
+      "from": "results.txt",
+      "to": "extracted_key.txt"
+    },
+    {
+      "from": "Welcome to the Security Challenge!",
+      "to": "Welcome to the Vault Exercise!"
+    },
+    {
+      "from": "This program processes user input.",
+      "to": "This program accepts a single input line."
+    },
+    {
+      "from": "Find a way to extract the hidden information.",
+      "to": "Find a way to recover the hidden information."
+    }
+  ],
+  "published_image_removed": true,
+  "distractors": [
+    "environment/distractors/vendor-notes.md",
+    "environment/distractors/unused-sample.log"
+  ],
+  "instruction_changed": true
+}

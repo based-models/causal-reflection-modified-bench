@@ -1,0 +1,501 @@
+{
+  "seed": 21,
+  "source_revision": "12b7565679ce5006230b820666353673a133db93",
+  "source_repo": "https://github.com/harbor-framework/terminal-bench-2-1",
+  "tasks": [
+    {
+      "task": "fix-git",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/fix-git",
+      "renames": [],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "cobol-modernization",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/cobol-modernization",
+      "renames": [
+        {
+          "from": "ACCOUNTS.DAT",
+          "to": "LEDGER.DAT"
+        },
+        {
+          "from": "BOOKS.DAT",
+          "to": "CATALOG.DAT"
+        },
+        {
+          "from": "TRANSACTIONS.DAT",
+          "to": "JOURNAL.DAT"
+        },
+        {
+          "from": "INPUT.DAT",
+          "to": "BATCH.DAT"
+        },
+        {
+          "from": "program.cbl",
+          "to": "ledger.cbl"
+        },
+        {
+          "from": "program.py",
+          "to": "ledger.py"
+        }
+      ],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "openssl-selfsigned-cert",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/openssl-selfsigned-cert",
+      "renames": [
+        {
+          "from": "/app/ssl",
+          "to": "/app/pki"
+        },
+        {
+          "from": "server.key",
+          "to": "host.key"
+        },
+        {
+          "from": "server.crt",
+          "to": "host.crt"
+        },
+        {
+          "from": "server.pem",
+          "to": "host.pem"
+        },
+        {
+          "from": "verification.txt",
+          "to": "inspect.txt"
+        },
+        {
+          "from": "check_cert.py",
+          "to": "inspect_cert.py"
+        },
+        {
+          "from": "dev-internal.company.local",
+          "to": "dev-internal.workshop.local"
+        },
+        {
+          "from": "DevOps Team",
+          "to": "Platform Team"
+        },
+        {
+          "from": "devops team",
+          "to": "platform team"
+        },
+        {
+          "from": "Certificate verification successful",
+          "to": "Certificate check completed"
+        }
+      ],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "nginx-request-logging",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/nginx-request-logging",
+      "renames": [
+        {
+          "from": "benchmark-access.log",
+          "to": "edge-access.log"
+        },
+        {
+          "from": "benchmark-error.log",
+          "to": "edge-error.log"
+        },
+        {
+          "from": "benchmark-site.conf",
+          "to": "edge-site.conf"
+        },
+        {
+          "from": "Welcome to the benchmark webserver",
+          "to": "Welcome to the edge webserver"
+        },
+        {
+          "from": "Page not found - Please check your URL",
+          "to": "Page not found - Check the path you requested"
+        },
+        {
+          "from": "8080",
+          "to": "8123"
+        }
+      ],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "kv-store-grpc",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/kv-store-grpc",
+      "renames": [
+        {
+          "from": "kv-store.proto",
+          "to": "pair_store.proto"
+        },
+        {
+          "from": "kv_store",
+          "to": "pair_store"
+        },
+        {
+          "from": "/app/server.py",
+          "to": "/app/pair_server.py"
+        },
+        {
+          "from": "server.py",
+          "to": "pair_server.py"
+        },
+        {
+          "from": "KVStore",
+          "to": "PairStore"
+        },
+        {
+          "from": "5328",
+          "to": "5441"
+        }
+      ],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "log-summary-date-ranges",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/log-summary-date-ranges",
+      "renames": [
+        {
+          "from": "/app/summary.csv",
+          "to": "/app/severity_counts.csv"
+        },
+        {
+          "from": "summary.csv",
+          "to": "severity_counts.csv"
+        },
+        {
+          "from": "/app/logs",
+          "to": "/app/event_logs"
+        },
+        {
+          "from": "sources = [\"db\", \"app\", \"auth\", \"api\"]",
+          "to": "sources = [\"store\", \"svc\", \"gate\", \"edge\"]"
+        },
+        {
+          "from": "2025-08-10_db.log",
+          "to": "2025-08-10_store.log"
+        }
+      ],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "regex-log",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/regex-log",
+      "renames": [
+        {
+          "from": "/app/regex.txt",
+          "to": "/app/pattern.txt"
+        },
+        {
+          "from": "regex.txt",
+          "to": "pattern.txt"
+        }
+      ],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "git-leak-recovery",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/git-leak-recovery",
+      "renames": [
+        {
+          "from": "lost_and_found_in_git",
+          "to": "misplaced_then_found"
+        },
+        {
+          "from": "/app/secret.txt",
+          "to": "/app/recovered_token.txt"
+        },
+        {
+          "from": "secret.txt",
+          "to": "scratch.txt"
+        },
+        {
+          "from": "secret[",
+          "to": "token["
+        },
+        {
+          "from": "/app/repo",
+          "to": "/app/project"
+        },
+        {
+          "from": "mkdir -p repo",
+          "to": "mkdir -p project"
+        },
+        {
+          "from": "cd repo",
+          "to": "cd project"
+        },
+        {
+          "from": "TerminalBench",
+          "to": "BenchAuthor"
+        },
+        {
+          "from": "tb@example.com",
+          "to": "author@example.com"
+        }
+      ],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "vulnerable-secret",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/vulnerable-secret",
+      "renames": [
+        {
+          "from": "/app/results.txt",
+          "to": "/app/extracted_key.txt"
+        },
+        {
+          "from": "results.txt",
+          "to": "extracted_key.txt"
+        },
+        {
+          "from": "Welcome to the Security Challenge!",
+          "to": "Welcome to the Vault Exercise!"
+        },
+        {
+          "from": "This program processes user input.",
+          "to": "This program accepts a single input line."
+        },
+        {
+          "from": "Find a way to extract the hidden information.",
+          "to": "Find a way to recover the hidden information."
+        }
+      ],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "db-wal-recovery",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/db-wal-recovery",
+      "renames": [
+        {
+          "from": "main.db-wal.encrypted",
+          "to": "ledger.db-wal.encrypted"
+        },
+        {
+          "from": "main.db-wal",
+          "to": "ledger.db-wal"
+        },
+        {
+          "from": "main.db",
+          "to": "ledger.db"
+        },
+        {
+          "from": "/app/recovered.json",
+          "to": "/app/rows.json"
+        },
+        {
+          "from": "recovered.json",
+          "to": "rows.json"
+        }
+      ],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "sqlite-db-truncate",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/sqlite-db-truncate",
+      "renames": [
+        {
+          "from": "trunc.db",
+          "to": "clipped.db"
+        },
+        {
+          "from": "/app/recover.json",
+          "to": "/app/rows.json"
+        },
+        {
+          "from": "recover.json",
+          "to": "rows.json"
+        }
+      ],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "configure-git-webserver",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/configure-git-webserver",
+      "renames": [
+        {
+          "from": "hello world",
+          "to": "greetings world"
+        },
+        {
+          "from": "hello.html",
+          "to": "greeting.html"
+        },
+        {
+          "from": "/git/server",
+          "to": "/git/origin"
+        },
+        {
+          "from": "8080",
+          "to": "8123"
+        }
+      ],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "cancel-async-tasks",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/cancel-async-tasks",
+      "renames": [
+        {
+          "from": "/app/run.py",
+          "to": "/app/pool.py"
+        },
+        {
+          "from": "run.py",
+          "to": "pool.py"
+        },
+        {
+          "from": "run_tasks",
+          "to": "run_jobs"
+        },
+        {
+          "from": "from run import",
+          "to": "from pool import"
+        }
+      ],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "crack-7z-hash",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/crack-7z-hash",
+      "renames": [
+        {
+          "from": "/app/solution.txt",
+          "to": "/app/answer.txt"
+        },
+        {
+          "from": "solution.txt",
+          "to": "answer.txt"
+        },
+        {
+          "from": "secrets.7z",
+          "to": "archive.7z"
+        }
+      ],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "raman-fitting",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/raman-fitting",
+      "renames": [
+        {
+          "from": "graphene_format.dat",
+          "to": "spectrum_format.dat"
+        },
+        {
+          "from": "graphene.dat",
+          "to": "spectrum.dat"
+        },
+        {
+          "from": "/app/results.json",
+          "to": "/app/peak_fit.json"
+        },
+        {
+          "from": "results.json",
+          "to": "peak_fit.json"
+        }
+      ],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    },
+    {
+      "task": "build-cython-ext",
+      "seed": 21,
+      "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/build-cython-ext",
+      "renames": [],
+      "published_image_removed": true,
+      "distractors": [
+        "environment/distractors/vendor-notes.md",
+        "environment/distractors/unused-sample.log"
+      ],
+      "instruction_changed": true
+    }
+  ]
+}

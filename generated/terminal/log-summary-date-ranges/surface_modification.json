@@ -1,0 +1,33 @@
+{
+  "task": "log-summary-date-ranges",
+  "seed": 21,
+  "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/log-summary-date-ranges",
+  "renames": [
+    {
+      "from": "/app/summary.csv",
+      "to": "/app/severity_counts.csv"
+    },
+    {
+      "from": "summary.csv",
+      "to": "severity_counts.csv"
+    },
+    {
+      "from": "/app/logs",
+      "to": "/app/event_logs"
+    },
+    {
+      "from": "sources = [\"db\", \"app\", \"auth\", \"api\"]",
+      "to": "sources = [\"store\", \"svc\", \"gate\", \"edge\"]"
+    },
+    {
+      "from": "2025-08-10_db.log",
+      "to": "2025-08-10_store.log"
+    }
+  ],
+  "published_image_removed": true,
+  "distractors": [
+    "environment/distractors/vendor-notes.md",
+    "environment/distractors/unused-sample.log"
+  ],
+  "instruction_changed": true
+}

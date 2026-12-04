@@ -1,0 +1,29 @@
+{
+  "task": "configure-git-webserver",
+  "seed": 21,
+  "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/configure-git-webserver",
+  "renames": [
+    {
+      "from": "hello world",
+      "to": "greetings world"
+    },
+    {
+      "from": "hello.html",
+      "to": "greeting.html"
+    },
+    {
+      "from": "/git/server",
+      "to": "/git/origin"
+    },
+    {
+      "from": "8080",
+      "to": "8123"
+    }
+  ],
+  "published_image_removed": true,
+  "distractors": [
+    "environment/distractors/vendor-notes.md",
+    "environment/distractors/unused-sample.log"
+  ],
+  "instruction_changed": true
+}

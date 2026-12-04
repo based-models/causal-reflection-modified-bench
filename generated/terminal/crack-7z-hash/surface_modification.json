@@ -1,0 +1,25 @@
+{
+  "task": "crack-7z-hash",
+  "seed": 21,
+  "source": "/Users/zacliu/Documents/abide/based-models/github/modified_bench_check/source/terminal-bench-2-1/tasks/crack-7z-hash",
+  "renames": [
+    {
+      "from": "/app/solution.txt",
+      "to": "/app/answer.txt"
+    },
+    {
+      "from": "solution.txt",
+      "to": "answer.txt"
+    },
+    {
+      "from": "secrets.7z",
+      "to": "archive.7z"
+    }
+  ],
+  "published_image_removed": true,
+  "distractors": [
+    "environment/distractors/vendor-notes.md",
+    "environment/distractors/unused-sample.log"
+  ],
+  "instruction_changed": true
+}
