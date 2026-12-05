@@ -3,7 +3,7 @@
 Model family: `glm` (GLM 5.3 Flash base vs the same model with Causal Reflection).
 Scores are mean reward on Terminal-Bench and Pass^1 on τ² airline. Absolute drop is original minus modified. Lift is Causal Reflection minus Base. Lift retention is modified lift divided by original lift.
 
-Numbers are from the `deep-swe-bench-run` jobs. Airline is 14 tasks × 4 trials, seed 421. Terminal-Bench is one trial per task.
+Numbers are from the `deep-swe-bench-run` jobs. Terminal-Bench is one trial per task. Airline is 14 tasks × 4 trials. The airline rows use seed 421 for the original tasks and seed 422 for the modified tasks.
 
 ## Terminal-Bench 2.1
 
@@ -18,22 +18,22 @@ Terminal-Bench here is one trial per task (Pass@1). On the original set the two 
 
 ## τ²-bench Airline
 
-Tasks in the subset: **14**. All four arms are 14/14 scored, 4 trials each.
+Tasks in the subset: **14**. All four arms are 14/14 scored, 4 trials each. Original scores are seed 421. Modified scores are seed 422.
 
 | Condition | Original Score | Modified Score | Absolute Drop | Lift vs Base (Original) | Lift vs Base (Modified) | Lift Retention |
 |---|---|---|---|---|---|---|
-| Base | 91.1% | 75.0% | 16.1% | 0.0% | 0.0% | — |
-| Causal Reflection | 92.9% | 76.8% | 16.1% | 1.8% | 1.8% | 1.000 |
+| Base | 91.1% | 73.2% | 17.9% | 0.0% | 0.0% | — |
+| Causal Reflection | 92.9% | 78.6% | 14.3% | 1.8% | 5.4% | 3.000 |
 
-Pass^1 is the mean over tasks of (successes / trials). Pass^4 is the mean over tasks of 1 only when all 4 trials succeed. The Pass^1 lift is one extra success out of 56 trials on each surface (51/56 to 52/56 original, 42/56 to 43/56 modified).
+Pass^1 is the mean over tasks of (successes / trials). On seed 421 the original arms are 51/56 and 52/56. On seed 422 the modified arms are 41/56 and 44/56.
 
-| Variant | Arm | Pass^1 | Pass^4 | Scored |
-|---|---|---|---|---|
-| original | Base | 91.1% | 78.6% | 14/14 |
-| original | Causal Reflection | 92.9% | 78.6% | 14/14 |
-| modified | Base | 75.0% | 64.3% | 14/14 |
-| modified | Causal Reflection | 76.8% | 57.1% | 14/14 |
+Pass^4 is the mean over tasks of 1 only when all 4 trials succeed. Those results are in the same runs:
 
-Pass^4 does not keep that edge: on the modified set Base is 9/14 clean sweeps and Causal Reflection is 8/14. Most of the 16.1-point Pass^1 drop is tasks 17 and 40, which go from 4/4 to 0/4 for both arms.
+| Variant | Seed | Arm | Pass^1 | Pass^4 | Clean sweeps | Scored |
+|---|---|---|---|---|---|---|
+| original | 421 | Base | 91.1% | 78.6% | 11/14 | 14/14 |
+| original | 421 | Causal Reflection | 92.9% | 78.6% | 11/14 | 14/14 |
+| modified | 422 | Base | 73.2% | 50.0% | 7/14 | 14/14 |
+| modified | 422 | Causal Reflection | 78.6% | 64.3% | 9/14 | 14/14 |
 
-The report script's "56/56 reflection markers" count is the model id `glm-5.3-flash:causal-reflection` stored on each message. The saved τ² results do not contain a separate reflect event.
+On this pairing the Pass^4 lift is 0 on the original set and 14.3 points on the modified set (7/14 clean sweeps to 9/14). Tasks 17 and 40 are 0/4 for both modified arms.
