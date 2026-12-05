@@ -4,6 +4,17 @@ Internal robustness check for Causal Reflection. It asks whether the lift of GLM
 
 This directory does not submit anything to a public leaderboard. It does not call a model. Running an arm is a separate step.
 
+## Scope and limitations
+
+This is a small diagnostic. The scores are in `COMPARISON.md`.
+
+- The subsets are 16 Terminal-Bench tasks and 14 airline tasks. The full suites are 89 and 50.
+- Original scores sit near the ceiling, so there is little room for a lift before the surface change. Terminal-Bench is 93.8% for both arms. Airline Pass^1 is 91.1% and 92.9%.
+- Terminal-Bench is one trial per task. One pass or fail moves the 16-task mean by about 6 points.
+- Modified Terminal-Bench leaves out `fix-git`. The image build failed before the agent started, so those percentages are 15 tasks.
+- Airline Pass^1 averages successes across 4 trials. Pass^4 counts a task only when all 4 succeed. On the reported pairing, Pass^1 lift is 1.8 points on the original set and 5.4 on the modified set. Pass^4 lift is 0 and 14.3 points on those same sets.
+- The lift shows up under the surface shift. On the original Terminal-Bench tasks the arms pass and fail the same tasks. On the original airline tasks the Pass^1 gap is one success, 51/56 versus 52/56. Airline original scores are seed 421 and modified scores are seed 422.
+
 ## What is already generated
 
 Regeneration is deterministic (`SEED = 21`).
@@ -15,7 +26,7 @@ Regeneration is deterministic (`SEED = 21`).
 
 `scripts/validate.py` checks that tool sequences, prices, policy fees, and the verifier's success predicates still match the originals. It passed on the files in `generated/`.
 
-`COMPARISON.md` is the score table. Every cell is blank until the eight runs below finish.
+`COMPARISON.md` is the score table from the finished runs.
 
 ## Subsets
 
